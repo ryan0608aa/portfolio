@@ -198,3 +198,16 @@ footer {
     grid-template-columns: 1fr; /* 手機版改為單欄 */
   }
 }
+.skill-tag {
+  background: #e0e7ff;
+  color: #1e40af;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.2s;
+}
+.skill-tag:hover {
+  transform: scale(1.08);
+  background: #2563eb;
+  color: #ffffff;
+}
