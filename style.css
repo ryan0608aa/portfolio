@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth; /* 平滑捲動 */
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+/* 導覽列 */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  z-index: 100;
+}
+
+.navbar a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar a:hover {
+  color: #2563eb;
+}
+
+/* 個人資訊 Hero 區 */
+.hero {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid #2563eb;
+}
+
+.subtitle {
+  color: #2563eb;
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+
+.bio {
+  max-width: 600px;
+  margin: 0.5rem auto 1.5rem;
+  color: #555;
+}
+
+.contact-links a {
+  display: inline-block;
+  margin: 0 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #f1f5f9;
+  color: #1e293b;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.contact-links a:hover {
+  background: #2563eb;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* 共用區塊容器 */
+.container {
+  max-width: 960px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #2563eb;
+  padding-left: 0.75rem;
+}
+
+/* 時間軸樣式 */
+.timeline {
+  border-left: 3px solid #2563eb;
+  padding-left: 1.5rem;
+  margin-left: 0.5rem;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 1.75rem;
+  background: #fff;
+  padding: 1.25rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -2.05rem;
+  top: 1.4rem;
+  width: 14px;
+  height: 14px;
+  background: #2563eb;
+  border-radius: 50%;
+}
+
+.timeline-date {
+  font-size: 0.875rem;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* 作品集卡片 Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px); /* Hover 浮起動畫 */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+.project-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.project-role {
+  display: inline-block;
+  font-size: 0.8rem;
+  background: #e0e7ff;
+  color: #1d4ed8;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #1e293b;
+  color: #cbd5e1;
+  margin-top: 4rem;
+}
+
+/* 響應式設計：手機版寬度 < 600px */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+  .navbar a {
+    margin: 0 0.6rem;
+    font-size: 0.9rem;
+  }
+  .projects-grid {
+    grid-template-columns: 1fr; /* 手機版改為單欄 */
+  }
+}
